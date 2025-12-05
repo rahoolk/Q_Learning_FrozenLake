@@ -1,0 +1,5 @@
+{
+  "name": "FrozenLake Q-Learning Viz",
+  "description": "An interactive visualization of the Q-Learning reinforcement learning algorithm solving the FrozenLake environment.",
+  "requestFramePermissions": []
+}
